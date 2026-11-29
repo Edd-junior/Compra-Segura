@@ -1,0 +1,44 @@
+{
+    "produtos_analisados": [
+        {
+            "asin": "B0G43VVHFQ",
+            "titulo": "Figura de Ação DC Premiere Superman™ 12\", Multicolor, Plástico, Mattel",
+            "marca": "Visite a loja Mattel",
+            "preco": "R$80,97",
+            "nota": 4.8,
+            "quantidade_avaliacoes": 157,
+            "vendedor": null,
+            "disponibilidade": null,
+            "imagem": "https://m.media-amazon.com/images/I/51Cj84PLf6L._AC_SY300_SX300_QL70_ML2_.jpg",
+            "link": "https://www.amazon.com.br/SupermanTM-Multicolor-Mattel-Brinquedo-super-her%C3%B3i/dp/B0G43VVHFQ/",
+            "status": "consultado",
+            "data": "2026-11-29T16:58:27-03:00",
+            "avaliacao_informativa": {
+                "sinais": [
+                    {
+                        "tipo": "positivo",
+                        "texto": "Nota média informada: 4.8/5."
+                    },
+                    {
+                        "tipo": "positivo",
+                        "texto": "157 avaliações informadas."
+                    },
+                    {
+                        "tipo": "atencao",
+                        "texto": "Nome do vendedor não retornado."
+                    }
+                ],
+                "aviso": "Triagem informativa baseada nos dados disponíveis. Não certifica a segurança do produto nem a legitimidade do vendedor. Confira o anúncio original, vendedor, entrega, devolução e avaliações recentes."
+            }
+        }
+    ],
+    "historico": [
+        {
+            "asin": "B0G43VVHFQ",
+            "titulo": "Figura de Ação DC Premiere Superman™ 12\", Multicolor, Plástico, Mattel",
+            "link": "https://www.amazon.com.br/SupermanTM-Multicolor-Mattel-Brinquedo-super-her%C3%B3i/dp/B0G43VVHFQ/",
+            "data": "2026-11-29T16:58:27-03:00",
+            "status": "consultado"
+        }
+    ]
+}

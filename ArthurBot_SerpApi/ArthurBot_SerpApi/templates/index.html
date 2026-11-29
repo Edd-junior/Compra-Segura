@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Arthur Bot</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body><main class="container">
+<header class="hero"><div class="logo">AB</div><p class="eyebrow">ANÁLISE DE PRODUTOS</p><h1>Arthur Bot</h1><p>Consulta informativa de produtos da Amazon Brasil</p></header>
+<section class="panel"><h2>Analisar produto</h2><p class="muted">Cole um link direto de produto da Amazon Brasil.</p><form id="formAnalise"><label for="linkProduto">Link do produto</label><input id="linkProduto" type="url" required placeholder="https://www.amazon.com.br/dp/XXXXXXXXXX"><button id="btnAnalisar">Consultar produto</button></form><div id="resultado" aria-live="polite"></div></section>
+<section class="panel"><div class="section-head"><div><h2>Histórico</h2><p class="muted">Consultas salvas no banco JSON.</p></div><button id="btnHistorico" class="secondary" type="button">Atualizar</button></div><div id="historico"></div></section>
+<footer><p id="status">Verificando servidor...</p><p>Os indicadores não garantem a segurança de uma compra.</p></footer>
+</main><script src="{{ url_for('static', filename='script.js') }}"></script></body></html>
